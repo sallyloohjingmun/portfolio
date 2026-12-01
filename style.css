@@ -223,3 +223,7 @@ a.mini-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.
 .camp{scroll-margin-top:70px}
 .case,.strategy-block,.proj{scroll-margin-top:70px}
 @media(max-width:820px){.proj{padding:28px 20px}}
+
+.case-head h4{font-size:1.35rem;margin:18px 0 4px}
+.pf figcaption span{display:block}
+.pf figcaption span+span{margin-top:4px;opacity:.8}
